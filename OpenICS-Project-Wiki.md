@@ -4,12 +4,12 @@
 4. What Design Principles Underlie OpenICS?
 5. How Does OpenICS Accomplish Its Goals?  
 
-What Is OpenICS?
+## What Is OpenICS?
 
-What Is OpenICS For?
+## What Is OpenICS For?
 
-What Problem Does OpenICS Solve?
+## What Problem Does OpenICS Solve?
 
-What Design Principles Underlie OpenICS?
+## What Design Principles Underlie OpenICS?
 
-How Does OpenICS Accomplish Its Goals?  
+## How Does OpenICS Accomplish Its Goals?  
